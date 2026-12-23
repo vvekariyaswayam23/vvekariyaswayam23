@@ -3,7 +3,7 @@
   <h1>Hi, I’m Swayam Vekariya 👋</h1>
   <strong>Data Analyst &nbsp; • &nbsp; Power BI Developer</strong>
   <p>Gujarat, India &nbsp; · &nbsp; 🟢 Open to freelance projects</p>
-  <p><a href="mailto:swayamvekariya.work@gmail.com"><b>✉️ &nbsp; Email me</b></a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="https://www.linkedin.com/in/swayam-vekariya-b56386352/"><b>🔗 &nbsp; LinkedIn</b></a></p>
+  <p><a href="mailto:swayamvekariya.work@gmail.com"><b>✉️ &nbsp; Email me</b></a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="https://www.linkedin.com/in/swayamvekariya/"><b>🔗 &nbsp; LinkedIn</b></a></p>
 </div>
 
 <br>
