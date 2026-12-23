@@ -1,54 +1,71 @@
-<h1 align="center">Swayam Vekariya</h1>
-<p align="center"><strong>Data Analyst · Power BI Developer</strong><br>Gujarat, India · Available for freelance projects</p>
+# Swayam Vekariya
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=1800&color=319DFF&background=0D1117&center=true&vCenter=true&width=540&height=60&lines=Turning+Data+into+Decisions.;Power+BI+dashboards+and+Excel+reports;SQL+analysis+and+Python+data+cleaning" alt="Turning Data into Decisions." />
-</p>
+**Data Analyst & Power BI Developer** &nbsp; &middot; &nbsp; Gujarat, India
 
-I turn spreadsheets and SQL tables into reports that help teams answer specific questions. Which branches are missing deposit targets? Where are customers leaving? Which products sell well but arrive late?
+I build dashboards for teams that spend more time putting reports together than using them. I clean the source data, check the totals and build a report your team can update each month.
 
-<p align="center">
-  <a href="mailto:swayamvekariya.work@gmail.com"><img alt="Email Swayam" src="https://img.shields.io/badge/Email_Swayam-0969DA?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/vekariya-swayam-b56386352/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge"></a>
-</p>
+[Discuss a freelance project](mailto:swayamvekariya.work@gmail.com) &nbsp; &middot; &nbsp; [Explore my work](#selected-work)
 
-## What I can build for you
+<br>
 
-- **Power BI dashboards** with data models, DAX measures and filters for comparing teams, products or time periods.
-- **Excel reports** with cleaned tables, PivotTables and charts you can update for the next reporting cycle.
-- **SQL and Python analyses** that check missing values, duplicates and inconsistent categories before summarizing the findings.
+## Selected work
 
-## Selected portfolio projects
+### Which customers are leaving?
 
-| Project | Business question | Tools |
-| :--- | :--- | :--- |
-| [Customer Churn](https://github.com/vvekariyaswayam23/Customer-Churn-Analytics) | How do churn and retention vary across customer groups? | MySQL, Power BI |
-| [Myntra Sales & Delivery](https://github.com/vvekariyaswayam23/Myntra-Business-Analytics-Dashboard) | What do 180,000 order records reveal about sales, ratings and delivery performance? | Power Query, DAX, Power BI |
-| [HDFC Bank Analytics](https://github.com/vvekariyaswayam23/HDFC-Bank-Financial-Analytics-Dashboard) | How do branch deposits compare with targets, and how is the loan portfolio distributed? | Power BI, DAX |
-| [HR Workforce Intelligence](https://github.com/vvekariyaswayam23/HR-Workforce-Intelligence-PowerBI) | How do hiring and attrition patterns differ across departments? | Power BI, DAX |
-| [Superstore Sales](https://github.com/vvekariyaswayam23/Superstore_ExcelDashboard) | Which regions and product categories contribute the most sales and profit? | Excel |
-| [Netflix Catalogue](https://github.com/vvekariyaswayam23/Netflix_Data_Analysis) | How has the mix of movies and TV shows changed over time? | Python, pandas, Matplotlib |
+**Customer Churn** &nbsp; / &nbsp; MySQL and Power BI
 
-## Tools I use
+A single churn rate can hide differences between customer groups. I used SQL to examine subscription records and built a one-page dashboard to compare churn and retention. The accompanying report summarizes the findings.
 
-![Power BI](https://img.shields.io/badge/%F0%9F%93%8A_Power_BI-0D1117?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-0969DA?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-0969DA?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0969DA?style=flat-square&logo=git&logoColor=white)
+[View the dashboard and report](https://github.com/vvekariyaswayam23/Customer-Churn-Analytics)
 
-## Have a project in mind?
+<br>
 
-Email [swayamvekariya.work@gmail.com](mailto:swayamvekariya.work@gmail.com) with the question you want answered, your data format and your deadline. A few anonymized sample rows are enough to start.
+### How well are top-selling products reaching customers?
+
+**Myntra** &nbsp; / &nbsp; Power Query and DAX
+
+I analyzed 180,000 order records to bring sales, inventory, delivery performance and customer ratings into one dashboard. A merchandiser can start with a popular product and check whether delivery and customer feedback tell the same story.
+
+[Explore the retail dashboard](https://github.com/vvekariyaswayam23/Myntra-Business-Analytics-Dashboard)
+
+<br>
+
+### Which branches are falling short of deposit targets?
+
+**HDFC Bank** &nbsp; / &nbsp; Power BI and DAX
+
+I designed a five-page report that moves from a bank-wide overview to individual branches. A manager can compare deposits with targets, then review loan portfolios and transaction patterns.
+
+[Explore the banking report](https://github.com/vvekariyaswayam23/HDFC-Bank-Financial-Analytics-Dashboard)
+
+<br>
 
 <details>
-<summary>GitHub activity</summary>
+<summary><strong>Three more projects in HR, Excel and Python</strong></summary>
 
-![GitHub stars](https://img.shields.io/github/stars/vvekariyaswayam23?style=flat-square&color=0969DA)
-![GitHub followers](https://img.shields.io/github/followers/vvekariyaswayam23?style=flat-square&color=0969DA)
-
-[Browse all repositories](https://github.com/vvekariyaswayam23?tab=repositories)
+- [People 360](https://github.com/vvekariyaswayam23/HR-Workforce-Intelligence-PowerBI) brings hiring, attrition and compensation together across 11 data tables.
+- [Superstore](https://github.com/vvekariyaswayam23/Superstore_ExcelDashboard) uses an Excel dashboard to compare sales and profit.
+- [Netflix](https://github.com/vvekariyaswayam23/Netflix_Data_Analysis) explores the streaming catalogue with pandas, NumPy and Matplotlib.
 
 </details>
+
+<br>
+
+## What you receive
+
+**Clean data**  
+A review of missing values, duplicate rows and inconsistent categories, with a record of what changed.
+
+**A working report**  
+An Excel workbook or Power BI dashboard built around the questions your team asks most often.
+
+**A practical handover**  
+A short guide to the metrics, the refresh steps and the checks to run when new data arrives.
+
+<br>
+
+## What would you like your next report to answer?
+
+Send me the question, your current file format and your deadline. A few anonymized rows are enough for a first look.
+
+**[swayamvekariya.work@gmail.com](mailto:swayamvekariya.work@gmail.com)**
